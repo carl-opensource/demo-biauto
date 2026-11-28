@@ -1,0 +1,284 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>BiAuto · Toyota, Lexus e Kia a Firenze (demo)</title>
+<meta name="description" content="Demo di restyling non ufficiale per BiAuto, realizzata da CarlHost.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#1d2328;--serena:#5f6a72;--marmo:#f6f5f2;--prato:#2d4a3c;--cotto:#a9543a;--line:#d9dad6;--sky:#17202c}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--marmo);color:var(--ink);font:400 16px/1.6 Manrope,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.demo{position:fixed;top:0;left:0;right:0;z-index:50;background:#0f1418;color:#e9ece9;font-size:12px;text-align:center;padding:6px 12px}
+.demo b{font-weight:700}.demo a{color:#9fd0b4}
+nav{position:fixed;top:30px;left:0;right:0;z-index:40;display:flex;justify-content:space-between;align-items:center;padding:14px clamp(16px,4vw,48px)}
+.logo{font:600 22px/1 "EB Garamond",serif;letter-spacing:.02em;color:#fff;text-decoration:none;background:rgba(15,20,24,.35);backdrop-filter:blur(10px);padding:9px 16px;border-radius:999px}
+.nl{display:flex;gap:4px;background:rgba(15,20,24,.45);backdrop-filter:blur(12px);padding:5px;border-radius:999px}
+.nl a{color:#fff;text-decoration:none;font-size:13px;font-weight:600;padding:8px 14px;border-radius:999px}
+.nl a:hover,.nl a:focus-visible{background:rgba(255,255,255,.14)}
+.nl a.wa{background:#fff;color:var(--ink)}
+@media(max-width:720px){.nl a:not(.wa){display:none}}
+.hero{position:relative;height:100vh;min-height:620px;overflow:hidden;background:linear-gradient(180deg,#141c27 0%,#26324a 46%,#8a6a6a 80%,#d49a7a 100%)}
+#gl{position:absolute;inset:0;width:100%;height:100%;display:block}
+.hc{position:absolute;left:clamp(16px,6vw,96px);bottom:clamp(40px,12vh,120px);max-width:560px;color:#fff;z-index:2}
+.hc h1{font:500 clamp(48px,7.4vw,104px)/.95 "EB Garamond",serif;letter-spacing:-.01em;text-shadow:0 2px 30px rgba(10,14,20,.5)}
+.hc p{margin-top:20px;font-size:17px;max-width:44ch;color:rgba(255,255,255,.88);text-shadow:0 1px 14px rgba(10,14,20,.6)}
+.cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:26px}
+.btn{display:inline-flex;align-items:center;gap:9px;padding:13px 22px;border-radius:999px;font-weight:700;font-size:14px;text-decoration:none;border:0;cursor:pointer}
+.btn svg{width:18px;height:18px}
+.btn.w{background:#fff;color:var(--ink)}
+.btn.g{background:rgba(255,255,255,.1);color:#fff;border:1px solid rgba(255,255,255,.4);backdrop-filter:blur(8px)}
+.btn.p{background:var(--prato);color:#fff}
+.btn:focus-visible,.chips button:focus-visible,.nl a:focus-visible{outline:2px solid #9fd0b4;outline-offset:2px}
+.yrs{position:absolute;right:clamp(16px,5vw,72px);bottom:clamp(40px,12vh,120px);z-index:2;color:#fff;text-align:right;font:400 15px/1.5 "EB Garamond",serif}
+.yrs div{opacity:.55;transition:opacity .6s}
+.yrs div.on{opacity:1}
+.yrs b{font:500 26px/1 "EB Garamond",serif;margin-right:8px}
+@media(max-width:900px){.yrs{display:none}.hc{bottom:48px}}
+.sec{max-width:1160px;margin:0 auto;padding:clamp(72px,11vw,130px) clamp(16px,4vw,40px)}
+h2{font:500 clamp(36px,5vw,60px)/1.02 "EB Garamond",serif;letter-spacing:-.01em;max-width:18ch}
+.lead{margin-top:18px;max-width:58ch;color:var(--serena);font-size:17px}
+.story{display:grid;grid-template-columns:repeat(6,1fr);gap:0;margin-top:56px;border-top:1px solid var(--line)}
+.story article{padding:22px 18px 0 0;border-right:1px solid var(--line);margin-right:18px;min-height:190px}
+.story article:last-child{border-right:0}
+.story time{font:500 34px/1 "EB Garamond",serif;color:var(--prato)}
+.story p{margin-top:12px;font-size:14.5px;line-height:1.55}
+@media(max-width:900px){.story{grid-template-columns:1fr 1fr}.story article{border-right:0;border-bottom:1px solid var(--line);min-height:0;padding-bottom:20px}}
+.marchi{display:grid;grid-template-columns:repeat(3,1fr);margin-top:48px;border:1px solid var(--line);border-radius:20px;overflow:hidden;background:#fff}
+.marchi div{padding:34px 28px;border-right:1px solid var(--line)}
+.marchi div:last-child{border-right:0}
+.marchi h3{font:500 34px/1 "EB Garamond",serif}
+.marchi small{display:block;margin-top:8px;color:var(--cotto);font-weight:700;font-size:13px}
+.marchi p{margin-top:14px;font-size:15px;color:var(--serena)}
+@media(max-width:760px){.marchi{grid-template-columns:1fr}.marchi div{border-right:0;border-bottom:1px solid var(--line)}}
+.sedi{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:48px}
+.sd{background:#fff;border:1px solid var(--line);border-radius:18px;padding:26px}
+.sd h3{font:500 28px/1.05 "EB Garamond",serif}
+.sd .ad{display:block;margin-top:8px;color:var(--serena);font-size:14.5px}
+.sd .row{display:flex;gap:8px;margin-top:20px;flex-wrap:wrap}
+.sd .row a{font-size:13px;font-weight:700;text-decoration:none;padding:8px 14px;border-radius:999px;border:1px solid var(--line)}
+.sd .row a.w{background:var(--prato);color:#fff;border-color:var(--prato)}
+.side{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:16px}
+.side .sd{background:transparent}
+@media(max-width:900px){.sedi,.side{grid-template-columns:1fr}}
+.dark{background:var(--sky);color:#eef0ee}
+.dark .sec{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.dark .lead{color:#b9c2c8}
+@media(max-width:900px){.dark .sec{grid-template-columns:1fr}}
+.box{background:#212b38;border:1px solid #334152;border-radius:24px;padding:26px}
+.l{font-size:13px;font-weight:700;color:#9fb0bd;margin:4px 0 10px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:18px}
+.chips button{font:600 13.5px Manrope,sans-serif;color:#dfe5e9;background:transparent;border:1px solid #3c4b5d;border-radius:999px;padding:9px 15px;cursor:pointer}
+.chips button.on{background:#eef0ee;color:var(--sky);border-color:#eef0ee}
+.bub{background:#dcf8c6;color:#13201a;border-radius:16px 16px 16px 4px;padding:14px 16px;font-size:15px;margin:6px 0 10px}
+.route{font-size:12.5px;color:#9fb0bd;margin-bottom:18px}
+footer{border-top:1px solid var(--line);font-size:13.5px;color:var(--serena)}
+footer .in{max-width:1160px;margin:0 auto;padding:36px clamp(16px,4vw,40px);display:flex;gap:40px;justify-content:space-between;flex-wrap:wrap}
+footer b{color:var(--ink)}
+.rv{opacity:0;transform:translateY(14px);transition:opacity .8s,transform .8s}
+.rv.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="demo"><b>Demo di restyling</b> non ufficiale per Bi Auto S.p.A., realizzata da <a href="https://carlhost.com" target="_blank" rel="noopener">CarlHost</a>. Sedi, storia e contatti dal sito attuale.</div>
+<nav><a class="logo" href="#">BiAuto</a><div class="nl"><a href="#storia">Storia</a><a href="#marchi">Marchi</a><a href="#sedi">Sedi</a><a class="wa" href="#whatsapp">WhatsApp</a></div></nav>
+<main>
+<section class="hero" aria-label="La cupola di Firenze, costruita mattone per mattone">
+  <canvas id="gl" aria-hidden="true"></canvas>
+  <div class="hc">
+    <h1 class="rv">Dal 1960, a Firenze.</h1>
+    <p class="rv">Concessionario ufficiale Toyota, Lexus e Kia per Firenze e provincia, con sedi a Sesto Fiorentino, Firenze Sud e Borgo San Lorenzo.</p>
+    <div class="cta rv"><a class="btn w" href="#whatsapp"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2.1 1-2.4c.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.7-.1l2 .9c.3.1.5.2.5.3.1.2.1.7-.1 1.3Z"/></svg>Scrivici su WhatsApp</a><a class="btn g" href="#sedi">Le sedi</a></div>
+  </div>
+  <div class="yrs" id="yrs" aria-hidden="true"><div><b>1962</b>Alfa Romeo</div><div><b>1994</b>Toyota</div><div><b>2013</b>Lexus</div><div><b>2023</b>Kia</div></div>
+</section>
+
+<section class="sec" id="storia">
+  <h2 class="rv">Una storia costruita un mattone alla volta.</h2>
+  <p class="lead rv">Alla fine degli anni '50 tre giovani fratelli dal Mugello arrivano a Sesto Fiorentino. Da quella officina nasce BiAuto.</p>
+  <div class="story">
+    <article class="rv"><time>1960</time><p>I fratelli Biancalani fondano l'officina "Biancalani e Fratelli".</p></article>
+    <article class="rv"><time>1962</time><p>Si inaugura il primo salone Alfa Romeo.</p></article>
+    <article class="rv"><time>1984</time><p>A Sesto Fiorentino apre la concessionaria Alfa Romeo "Biancalani Auto", con usato e officina.</p></article>
+    <article class="rv"><time>1994</time><p>Inizia la strada con Toyota Motor Italia.</p></article>
+    <article class="rv"><time>2013</time><p>Si aggiunge Lexus.</p></article>
+    <article class="rv"><time>2023</time><p>Dal 1° ottobre, concessionario esclusivo Kia per Firenze e provincia.</p></article>
+  </div>
+</section>
+
+<section class="sec" id="marchi" style="padding-top:0">
+  <h2 class="rv">Tre marchi, una sola casa.</h2>
+  <div class="marchi rv">
+    <div><h3>Toyota</h3><small>dal 1994</small><p>Gamma nuova, ibrida ed elettrica, con promozioni e auto pronte in consegna.</p></div>
+    <div><h3>Lexus</h3><small>dal 2013</small><p>La casa premium di Toyota, nello showroom BiAuto.</p></div>
+    <div><h3>Kia</h3><small>dal 2023</small><p>Concessionario esclusivo per Firenze e provincia.</p></div>
+  </div>
+</section>
+
+<section class="sec" id="sedi" style="padding-top:0">
+  <h2 class="rv">Dove trovarci.</h2>
+  <div class="sedi">
+    <article class="sd rv"><h3>Sesto Fiorentino</h3><span class="ad">Via San Morese 9, 50019 Sesto Fiorentino. Qui si trova anche il Centro Usato.</span><div class="row"><a href="tel:+3905579971">055 79971</a><a class="w" target="_blank" rel="noopener" href="https://wa.me/393468498566">WhatsApp</a></div></article>
+    <article class="sd rv"><h3>Firenze Sud</h3><span class="ad">Zona Varlungo, Via G. Ambrosoli 68/70, 50136 Firenze</span><div class="row"><a href="tel:+3905579971">055 79971</a><a class="w" target="_blank" rel="noopener" href="https://wa.me/393468498566">WhatsApp</a></div></article>
+    <article class="sd rv"><h3>Borgo San Lorenzo</h3><span class="ad">Via Giovanni XXIII 51, 50032 Borgo San Lorenzo</span><div class="row"><a href="tel:+390557997541">055 7997541</a><a class="w" target="_blank" rel="noopener" href="https://wa.me/393468498566">WhatsApp</a></div></article>
+  </div>
+  <div class="side">
+    <article class="sd rv"><h3>Carrozzeria BiAuto</h3><span class="ad">Via Lama Luciano 25, 50019 Sesto Fiorentino</span><div class="row"><a href="tel:+390557997303">055 7997303</a></div></article>
+    <article class="sd rv"><h3>Centro Consegne</h3><span class="ad">Via San Morese 44, 50041 Calenzano</span><div class="row"><a href="tel:+390557997203">055 7997203</a></div></article>
+  </div>
+</section>
+
+<section class="dark" id="whatsapp"><div class="sec">
+  <div><h2>Scrivici, ti rispondiamo noi.</h2><p class="lead">Scegli la sede e cosa ti serve: il messaggio è già pronto e arriva al WhatsApp di BiAuto.</p></div>
+  <div class="box">
+    <div class="l">Sede</div><div class="chips" id="cS"><button class="on">Sesto Fiorentino</button><button>Firenze Sud</button><button>Borgo San Lorenzo</button></div>
+    <div class="l">Mi serve</div><div class="chips" id="cW"><button class="on">un preventivo Toyota</button><button>un preventivo Lexus</button><button>un preventivo Kia</button><button>un'auto usata</button><button>l'officina</button><button>la carrozzeria</button></div>
+    <div class="bub" id="bub"></div><p class="route">Il messaggio arriva a: BiAuto, WhatsApp Business</p>
+    <a class="btn w" id="go" href="#" target="_blank" rel="noopener">Apri WhatsApp</a>
+  </div>
+</div></section>
+</main>
+<footer><div class="in"><div><b>Bi Auto S.p.A.</b><br>Via San Morese 9, Sesto Fiorentino (FI). P.IVA 04585090485</div><div><b>Questa è una demo</b><br>Restyling dimostrativo non ufficiale, realizzato da CarlHost. Non indicizzato.</div></div></footer>
+<script>
+let s="Sesto Fiorentino",w="un preventivo Toyota";
+function upd(){const t=`Salve, vorrei ${w} presso la sede BiAuto di ${s}.`;document.getElementById("bub").textContent=t;document.getElementById("go").href="https://wa.me/393468498566?text="+encodeURIComponent(t);}
+[["cS",v=>s=v],["cW",v=>w=v]].forEach(([id,f])=>document.getElementById(id).addEventListener("click",e=>{const x=e.target.closest("button");if(!x)return;x.parentNode.querySelectorAll("button").forEach(y=>y.classList.toggle("on",y===x));f(x.textContent);upd();}));upd();
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target);}}),{threshold:.12});
+document.querySelectorAll(".rv").forEach(el=>io.observe(el));
+</script>
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"}}</script>
+<script type="module">
+import * as THREE from "three";
+const cv=document.getElementById("gl");
+const R=new THREE.WebGLRenderer({canvas:cv,antialias:true,alpha:true});
+R.setPixelRatio(Math.min(devicePixelRatio,2));R.toneMapping=THREE.ACESFilmicToneMapping;R.toneMappingExposure=1.05;R.shadowMap.enabled=true;
+const S=new THREE.Scene();S.fog=new THREE.Fog(0x2a3346,26,60);
+const cam=new THREE.PerspectiveCamera(36,1,.1,200);
+S.add(new THREE.HemisphereLight(0xaebbd6,0x3a2a26,.9));
+const sun=new THREE.DirectionalLight(0xffc49a,2.6);sun.position.set(-14,9,10);sun.castShadow=true;sun.shadow.mapSize.set(2048,2048);
+Object.assign(sun.shadow.camera,{left:-10,right:10,top:12,bottom:-6,near:1,far:60});S.add(sun);
+const rim=new THREE.DirectionalLight(0x8fa6d8,.8);rim.position.set(10,6,-10);S.add(rim);
+const G=new THREE.Group();S.add(G);
+const RD=4,OCT=8,cos8=Math.cos(Math.PI/8);
+// quinto acuto profile: x = -0.6R + 1.6R cos t, y = 1.6R sin t
+const prof=t=>[ -0.6*RD+1.6*RD*Math.cos(t), 1.6*RD*Math.sin(t) ];
+const TMAX=Math.acos((0.17*RD+0.6*RD)/(1.6*RD));
+// drum
+const marble=new THREE.MeshStandardMaterial({color:0xefeae2,roughness:.55});
+const green=new THREE.MeshStandardMaterial({color:0x3e5a4a,roughness:.6});
+const drumH=2.4;
+const drum=new THREE.Mesh(new THREE.CylinderGeometry(RD/cos8*1.02,RD/cos8*1.02,drumH,OCT,1),marble);drum.rotation.y=Math.PI/8;drum.position.y=-drumH/2;drum.castShadow=drum.receiveShadow=true;G.add(drum);
+for(const y of [-.15,-drumH+.25]){const b=new THREE.Mesh(new THREE.CylinderGeometry(RD/cos8*1.035,RD/cos8*1.035,.14,OCT),green);b.rotation.y=Math.PI/8;b.position.y=y;G.add(b);}
+// oculi
+const ocG=new THREE.TorusGeometry(.42,.09,10,28),ocM=new THREE.MeshStandardMaterial({color:0x22262b,roughness:.9});
+for(let k=0;k<OCT;k++){const a=(k+.5)/OCT*Math.PI*2;const o=new THREE.Mesh(new THREE.CircleGeometry(.4,24),ocM);const rr=RD*1.03;o.position.set(Math.cos(a)*rr,-drumH/2,Math.sin(a)*rr);o.lookAt(o.position.x*2,-drumH/2,o.position.z*2);G.add(o);const t=new THREE.Mesh(ocG,marble);t.position.copy(o.position);t.quaternion.copy(o.quaternion);G.add(t);}
+// lower building block
+const base=new THREE.Mesh(new THREE.BoxGeometry(14,3,9),new THREE.MeshStandardMaterial({color:0xe6dfd4,roughness:.7}));base.position.y=-drumH-1.5;base.receiveShadow=base.castShadow=true;G.add(base);
+for(let i=-3;i<=3;i++){const p=new THREE.Mesh(new THREE.BoxGeometry(.18,3,.1),green);p.position.set(i*2,-drumH-1.5,4.55);G.add(p);}
+// bricks on octagonal shells
+const BL=.26,BH=.12,BD=.2;
+const bricks=[];
+const LAY=Math.round((1.6*RD*TMAX)/BH*0.62);
+for(let i=0;i<LAY;i++){
+  const t=i/LAY*TMAX,[x,y]=prof(t),[x2,y2]=prof((i+1)/LAY*TMAX);
+  const tilt=Math.atan2(x-x2,y2-y);
+  for(let k=0;k<OCT;k++){
+    const a0=k/OCT*Math.PI*2,a1=(k+1)/OCT*Math.PI*2;
+    const vr=x/cos8;const p0=[Math.cos(a0)*vr,Math.sin(a0)*vr],p1=[Math.cos(a1)*vr,Math.sin(a1)*vr];
+    const len=Math.hypot(p1[0]-p0[0],p1[1]-p0[1]);const n=Math.max(1,Math.floor(len/BL));
+    const am=(a0+a1)/2;
+    for(let j=0;j<n;j++){
+      const f=(j+.5)/n;const px=p0[0]+(p1[0]-p0[0])*f,pz=p0[1]+(p1[1]-p0[1])*f;
+      const spina=(j+i*3)%7===0;
+      bricks.push({x:px,y,z:pz,ry:-am+Math.PI/2,tilt,spina,layer:i,sc:len/n/BL});
+    }
+  }
+}
+const bg=new THREE.BoxGeometry(BL*.94,BH*.86,BD);
+const bm=new THREE.MeshStandardMaterial({roughness:.78,metalness:0});
+const IM=new THREE.InstancedMesh(bg,bm,bricks.length);IM.castShadow=IM.receiveShadow=true;
+const col=new THREE.Color();
+bricks.forEach((b,i)=>{col.setHSL(.035+Math.random()*.02,.5+Math.random()*.12,.36+Math.random()*.1);if(b.spina)col.multiplyScalar(.8);IM.setColorAt(i,col);});
+G.add(IM);
+// marble ribs at the 8 corners
+for(let k=0;k<OCT;k++){
+  const a=k/OCT*Math.PI*2;const pts=[];
+  for(let i=0;i<=40;i++){const [x,y]=prof(i/40*TMAX);const vr=x/cos8+.06;pts.push(new THREE.Vector3(Math.cos(a)*vr,y,Math.sin(a)*vr));}
+  const rib=new THREE.Mesh(new THREE.TubeGeometry(new THREE.CatmullRomCurve3(pts),60,.11,8),marble);rib.castShadow=true;rib.userData.rib=1;G.add(rib);
+}
+// lantern
+const lan=new THREE.Group();const [lx,ly]=prof(TMAX);lan.position.y=ly;G.add(lan);
+const lb=new THREE.Mesh(new THREE.CylinderGeometry(.75,.85,.3,OCT),marble);lan.add(lb);
+const lc=new THREE.Mesh(new THREE.CylinderGeometry(.5,.55,1.2,OCT,1,true),marble);lc.position.y=.75;lan.add(lc);
+const glow=new THREE.Mesh(new THREE.CylinderGeometry(.42,.42,1.1,OCT),new THREE.MeshBasicMaterial({color:0xffd9a0}));glow.position.y=.75;lan.add(glow);
+const lcap=new THREE.Mesh(new THREE.ConeGeometry(.6,1.3,OCT),marble);lcap.position.y=2;lan.add(lcap);
+const ball=new THREE.Mesh(new THREE.SphereGeometry(.16,16,12),new THREE.MeshStandardMaterial({color:0xd8b25a,metalness:.9,roughness:.25}));ball.position.y=2.8;lan.add(ball);
+const lamp=new THREE.PointLight(0xffc58a,0,8);lamp.position.y=.8;lan.add(lamp);
+lan.scale.setScalar(.001);
+// city: low roofs around
+const roofs=new THREE.InstancedMesh(new THREE.BoxGeometry(1,1,1),new THREE.MeshStandardMaterial({roughness:.85}),900);
+let ri=0;const m4=new THREE.Matrix4(),q=new THREE.Quaternion(),v=new THREE.Vector3(),sc=new THREE.Vector3();
+for(let i=0;i<900;i++){
+  const a=Math.random()*Math.PI*2,r=9+Math.pow(Math.random(),.7)*34;
+  const x=Math.cos(a)*r,z=Math.sin(a)*r;if(Math.abs(x)<8&&Math.abs(z)<6)continue;
+  const h=.8+Math.random()*2.2;
+  m4.compose(v.set(x,-drumH-3+h/2,z),q.setFromAxisAngle(new THREE.Vector3(0,1,0),Math.round(Math.random()*4)*Math.PI/2+(Math.random()-.5)*.3),sc.set(1.2+Math.random()*2.2,h,1.2+Math.random()*2.2));
+  roofs.setMatrixAt(ri,m4);col.setHSL(.06+Math.random()*.03,.25+Math.random()*.2,.55+Math.random()*.18);roofs.setColorAt(ri,col);ri++;
+}
+roofs.count=ri;roofs.receiveShadow=roofs.castShadow=true;G.add(roofs);
+const ground=new THREE.Mesh(new THREE.CircleGeometry(80,48),new THREE.MeshStandardMaterial({color:0x6d5a4e,roughness:1}));ground.rotation.x=-Math.PI/2;ground.position.y=-drumH-3;ground.receiveShadow=true;G.add(ground);
+// campanile (Giotto) as a slender tower
+const camp=new THREE.Group();camp.position.set(-8.5,-drumH-3,3.5);G.add(camp);
+const ch=13;const ct=new THREE.Mesh(new THREE.BoxGeometry(1.5,ch,1.5),marble);ct.position.y=ch/2;ct.castShadow=true;camp.add(ct);
+for(let i=1;i<5;i++){const b=new THREE.Mesh(new THREE.BoxGeometry(1.56,.12,1.56),green);b.position.y=i*ch/5;camp.add(b);}
+const ctop=new THREE.Mesh(new THREE.BoxGeometry(1.8,.25,1.8),marble);ctop.position.y=ch+.1;camp.add(ctop);
+// hills
+const hillM=new THREE.MeshStandardMaterial({color:0x3c4a52,roughness:1,flatShading:true});
+for(let i=0;i<9;i++){const h=new THREE.Mesh(new THREE.SphereGeometry(10+Math.random()*8,10,6,0,Math.PI*2,0,Math.PI/2),hillM);const a=Math.PI*.9+i/9*Math.PI*1.2;h.position.set(Math.cos(a)*52,-drumH-3,Math.sin(a)*52);h.scale.y=.35+Math.random()*.25;S.add(h);}
+// build animation
+const dummy=new THREE.Object3D();
+const T0=performance.now();let scrollP=0;
+const red=matchMedia("(prefers-reduced-motion: reduce)").matches;
+function place(prog){
+  const front=prog*(LAY+14);
+  for(let i=0;i<bricks.length;i++){
+    const b=bricks[i];let k=(front-b.layer)/14;k=Math.min(1,Math.max(0,k));
+    const e=1-Math.pow(1-k,3);
+    dummy.position.set(b.x*(1+(1-e)*.9),b.y+(1-e)*6,b.z*(1+(1-e)*.9));
+    dummy.rotation.set(0,0,0);dummy.rotateY(b.ry);dummy.rotateX(b.tilt);
+    if(b.spina)dummy.rotateZ(Math.PI/2);
+    dummy.rotateY((1-e)*3);
+    const s=k<=0?0:e;dummy.scale.set(b.sc*s,s,s);
+    dummy.updateMatrix();IM.setMatrixAt(i,dummy.matrix);
+  }
+  IM.instanceMatrix.needsUpdate=true;
+}
+const yrs=[...document.querySelectorAll("#yrs div")];
+function size(){const w=cv.clientWidth,h=cv.clientHeight;R.setSize(w,h,false);cam.aspect=w/h;cam.updateProjectionMatrix();
+  if(w>900)cam.setViewOffset(w,h,-w*.2,0,w,h);else cam.clearViewOffset();
+  G.position.y=w>900?-.5:2.2;G.scale.setScalar(w<600?.6:1);}
+addEventListener("resize",size);size();
+addEventListener("scroll",()=>{scrollP=Math.min(1,scrollY/innerHeight);},{passive:true});
+let last=-1;
+function tick(now){
+  const t=(now-T0)/1000;
+  const prog=red?1:Math.min(1,Math.max(0,(t-.4)/5.2));
+  if(prog!==last){place(prog);last=prog;}
+  const ls=Math.min(1,Math.max(0,(prog-.9)/.1));lan.scale.setScalar(Math.max(.001,ls));lamp.intensity=ls*6;
+  yrs.forEach((d,i)=>d.classList.toggle("on",prog>=(i+1)/5));
+  const a=(red?0:t*.06)+.9+scrollP*.6;
+  cam.position.set(Math.cos(a)*24,6.5+scrollP*4,Math.sin(a)*24);
+  cam.lookAt(0,3.2+scrollP*2,0);
+  R.render(S,cam);requestAnimationFrame(tick);
+}
+requestAnimationFrame(tick);
+</script>
+</body>
+</html>
