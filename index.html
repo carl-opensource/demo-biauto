@@ -2,283 +2,324 @@
 <html lang="it">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
+<meta name="color-scheme" content="only light">
 <title>BiAuto · Toyota, Lexus e Kia a Firenze (demo)</title>
-<meta name="description" content="Demo di restyling non ufficiale per BiAuto, realizzata da CarlHost.">
+<meta name="description" content="Demo di restyling non ufficiale per Bi Auto S.p.A., realizzata da CarlHost.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
-:root{--ink:#1d2328;--serena:#5f6a72;--marmo:#f6f5f2;--prato:#2d4a3c;--cotto:#a9543a;--line:#d9dad6;--sky:#17202c}
+:root{--pl:#EDEEEB;--pl2:#E2E4E0;--st:#6E7A80;--st2:#4F5A60;--ink:#1B2225;--muted:#5E686D;--line:rgba(27,34,37,.12);--w:#fff}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
-body{background:var(--marmo);color:var(--ink);font:400 16px/1.6 Manrope,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
-a{color:inherit}
-.demo{position:fixed;top:0;left:0;right:0;z-index:50;background:#0f1418;color:#e9ece9;font-size:12px;text-align:center;padding:6px 12px}
-.demo b{font-weight:700}.demo a{color:#9fd0b4}
-nav{position:fixed;top:30px;left:0;right:0;z-index:40;display:flex;justify-content:space-between;align-items:center;padding:14px clamp(16px,4vw,48px)}
-.logo{font:600 22px/1 "EB Garamond",serif;letter-spacing:.02em;color:#fff;text-decoration:none;background:rgba(15,20,24,.35);backdrop-filter:blur(10px);padding:9px 16px;border-radius:999px}
-.nl{display:flex;gap:4px;background:rgba(15,20,24,.45);backdrop-filter:blur(12px);padding:5px;border-radius:999px}
-.nl a{color:#fff;text-decoration:none;font-size:13px;font-weight:600;padding:8px 14px;border-radius:999px}
-.nl a:hover,.nl a:focus-visible{background:rgba(255,255,255,.14)}
-.nl a.wa{background:#fff;color:var(--ink)}
-@media(max-width:720px){.nl a:not(.wa){display:none}}
-.hero{position:relative;height:100vh;min-height:620px;overflow:hidden;background:linear-gradient(180deg,#141c27 0%,#26324a 46%,#8a6a6a 80%,#d49a7a 100%)}
-#gl{position:absolute;inset:0;width:100%;height:100%;display:block}
-.hc{position:absolute;left:clamp(16px,6vw,96px);bottom:clamp(40px,12vh,120px);max-width:560px;color:#fff;z-index:2}
-.hc h1{font:500 clamp(48px,7.4vw,104px)/.95 "EB Garamond",serif;letter-spacing:-.01em;text-shadow:0 2px 30px rgba(10,14,20,.5)}
-.hc p{margin-top:20px;font-size:17px;max-width:44ch;color:rgba(255,255,255,.88);text-shadow:0 1px 14px rgba(10,14,20,.6)}
-.cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:26px}
-.btn{display:inline-flex;align-items:center;gap:9px;padding:13px 22px;border-radius:999px;font-weight:700;font-size:14px;text-decoration:none;border:0;cursor:pointer}
+body{background:var(--pl);color:var(--ink);font-family:Manrope,system-ui,sans-serif;font-size:16.5px;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+:focus-visible{outline:2px solid var(--st2);outline-offset:3px;border-radius:6px}
+.wrap{width:min(1300px,100% - 48px);margin-inline:auto}
+.demo{position:relative;z-index:60;background:var(--ink);color:#c5cbce;font-size:12.5px;text-align:center;padding:7px 16px}
+.demo a{color:#fff;text-decoration:underline}
+h1,h2,h3{line-height:1.02}
+.h2{font-family:"Cormorant Garamond",serif;font-weight:600;font-size:clamp(42px,5.4vw,84px);letter-spacing:-.015em}
+.lead{font-size:clamp(16.5px,1.3vw,19px);color:var(--muted);max-width:560px;margin-top:18px}
+.sec{padding:clamp(80px,10vw,140px) 0}
+.shead{display:flex;justify-content:space-between;align-items:flex-end;gap:40px;margin-bottom:clamp(34px,4.5vw,60px)}
+.kick{font-size:13px;font-weight:700;letter-spacing:.08em;color:var(--st)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:14px 22px;border-radius:4px;font-weight:700;font-size:14.5px;white-space:nowrap;transition:background .2s,box-shadow .2s}
 .btn svg{width:18px;height:18px}
-.btn.w{background:#fff;color:var(--ink)}
-.btn.g{background:rgba(255,255,255,.1);color:#fff;border:1px solid rgba(255,255,255,.4);backdrop-filter:blur(8px)}
-.btn.p{background:var(--prato);color:#fff}
-.btn:focus-visible,.chips button:focus-visible,.nl a:focus-visible{outline:2px solid #9fd0b4;outline-offset:2px}
-.yrs{position:absolute;right:clamp(16px,5vw,72px);bottom:clamp(40px,12vh,120px);z-index:2;color:#fff;text-align:right;font:400 15px/1.5 "EB Garamond",serif}
-.yrs div{opacity:.55;transition:opacity .6s;text-shadow:0 1px 12px rgba(10,14,20,.9)}
-.yrs div.on{opacity:1}
-.yrs b{font:500 26px/1 "EB Garamond",serif;margin-right:8px}
-@media(max-width:900px){.yrs{display:none}.hc{bottom:48px}}
-.sec{max-width:1160px;margin:0 auto;padding:clamp(72px,11vw,130px) clamp(16px,4vw,40px)}
-h2{font:500 clamp(36px,5vw,60px)/1.02 "EB Garamond",serif;letter-spacing:-.01em;max-width:18ch}
-.lead{margin-top:18px;max-width:58ch;color:var(--serena);font-size:17px}
-.story{display:grid;grid-template-columns:repeat(6,1fr);gap:0;margin-top:56px;border-top:1px solid var(--line)}
-.story article{padding:22px 18px 0 0;border-right:1px solid var(--line);margin-right:18px;min-height:190px}
-.story article:last-child{border-right:0}
-.story time{font:500 34px/1 "EB Garamond",serif;color:var(--prato)}
-.story p{margin-top:12px;font-size:14.5px;line-height:1.55}
-@media(max-width:900px){.story{grid-template-columns:1fr 1fr}.story article{border-right:0;border-bottom:1px solid var(--line);min-height:0;padding-bottom:20px}}
-.marchi{display:grid;grid-template-columns:repeat(3,1fr);margin-top:48px;border:1px solid var(--line);border-radius:20px;overflow:hidden;background:#fff}
-.marchi div{padding:34px 28px;border-right:1px solid var(--line)}
-.marchi div:last-child{border-right:0}
-.marchi h3{font:500 34px/1 "EB Garamond",serif}
-.marchi small{display:block;margin-top:8px;color:var(--cotto);font-weight:700;font-size:13px}
-.marchi p{margin-top:14px;font-size:15px;color:var(--serena)}
-@media(max-width:760px){.marchi{grid-template-columns:1fr}.marchi div{border-right:0;border-bottom:1px solid var(--line)}}
-.sedi{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:48px}
-.sd{background:#fff;border:1px solid var(--line);border-radius:18px;padding:26px}
-.sd h3{font:500 28px/1.05 "EB Garamond",serif}
-.sd .ad{display:block;margin-top:8px;color:var(--serena);font-size:14.5px}
-.sd .row{display:flex;gap:8px;margin-top:20px;flex-wrap:wrap}
-.sd .row a{font-size:13px;font-weight:700;text-decoration:none;padding:8px 14px;border-radius:999px;border:1px solid var(--line)}
-.sd .row a.w{background:var(--prato);color:#fff;border-color:var(--prato)}
-.side{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:16px}
-.side .sd{background:transparent}
-@media(max-width:900px){.sedi,.side{grid-template-columns:1fr}}
-.dark{background:var(--sky);color:#eef0ee}
-.dark .sec{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
-.dark .lead{color:#b9c2c8}
-@media(max-width:900px){.dark .sec{grid-template-columns:1fr}}
-.box{background:#212b38;border:1px solid #334152;border-radius:24px;padding:26px}
-.l{font-size:13px;font-weight:700;color:#9fb0bd;margin:4px 0 10px}
-.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:18px}
-.chips button{font:600 13.5px Manrope,sans-serif;color:#dfe5e9;background:transparent;border:1px solid #3c4b5d;border-radius:999px;padding:9px 15px;cursor:pointer}
-.chips button.on{background:#eef0ee;color:var(--sky);border-color:#eef0ee}
-.bub{background:#dcf8c6;color:#13201a;border-radius:16px 16px 16px 4px;padding:14px 16px;font-size:15px;margin:6px 0 10px}
-.route{font-size:12.5px;color:#9fb0bd;margin-bottom:18px}
-footer{border-top:1px solid var(--line);font-size:13.5px;color:var(--serena)}
-footer .in{max-width:1160px;margin:0 auto;padding:36px clamp(16px,4vw,40px);display:flex;gap:40px;justify-content:space-between;flex-wrap:wrap}
-footer b{color:var(--ink)}
-.rv{opacity:0;transform:translateY(14px);transition:opacity .8s,transform .8s}
+.b1{background:var(--ink);color:#fff}.b1:hover{background:var(--st2)}
+.b2{background:#fff;box-shadow:inset 0 0 0 1px var(--line)}.b2:hover{box-shadow:inset 0 0 0 1px var(--ink)}
+.nav{position:fixed;left:0;right:0;top:0;z-index:50;transition:background .35s,box-shadow .35s}
+.nav.solid{background:rgba(237,238,235,.86);backdrop-filter:blur(18px) saturate(1.4);-webkit-backdrop-filter:blur(18px) saturate(1.4);box-shadow:0 1px 0 var(--line)}
+.nav .wrap{display:flex;align-items:center;height:72px;gap:24px}
+.logo{display:flex;align-items:baseline;gap:10px}
+.logo b{font-family:"Cormorant Garamond",serif;font-size:30px;font-weight:600}
+.logo span{font-size:12px;color:var(--muted)}
+.nav nav{margin-left:auto;display:flex;align-items:center;gap:2px}
+.nl{padding:9px 14px;border-radius:4px;font-size:14.5px;font-weight:600;transition:background .2s}
+.nl:hover{background:rgba(27,34,37,.06)}
+.nav .btn{padding:11px 18px;margin-left:10px}
+.burger{display:none;margin-left:auto;width:44px;height:44px}
+.burger i{display:block;width:20px;height:2px;background:currentColor;margin:5px auto}
+.mm{position:fixed;inset:0;z-index:70;background:var(--pl);padding:24px;display:flex;flex-direction:column;transform:translateY(-100%);transition:transform .5s cubic-bezier(.2,.8,.1,1)}
+.mm.open{transform:none}
+.mm a{font-family:"Cormorant Garamond",serif;font-size:38px;font-weight:600;padding:8px 0;border-bottom:1px solid var(--line)}
+.mm .x{align-self:flex-end;width:44px;height:44px;font-size:28px}
+.tour{position:relative;height:520vh}
+.stick{position:sticky;top:0;height:100vh;overflow:hidden;background:linear-gradient(#f4f5f2,#e4e6e2)}
+#gl{position:absolute;inset:0;width:100%;height:100%;display:block}
+.intro{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:flex-end;padding-bottom:9vh;pointer-events:none}
+.intro .wrap>div{max-width:640px;pointer-events:auto;background:linear-gradient(90deg,rgba(237,238,235,.94),rgba(237,238,235,.7) 70%,transparent);padding:26px 30px 26px 0;border-radius:4px}
+.intro h1{font-family:"Cormorant Garamond",serif;font-weight:600;font-size:clamp(52px,7vw,112px);letter-spacing:-.02em;line-height:.92}
+.intro h1 em{font-style:italic;font-weight:500;color:var(--st2)}
+.intro p{color:var(--muted);font-size:clamp(16px,1.3vw,18.5px);max-width:470px;margin-top:18px}
+.intro .hb{display:flex;gap:10px;margin-top:24px;flex-wrap:wrap}
+.scrollhint{position:absolute;left:50%;bottom:22px;transform:translateX(-50%);font-size:12.5px;font-weight:700;letter-spacing:.06em;color:var(--st2);display:flex;flex-direction:column;align-items:center;gap:6px}
+.scrollhint i{width:1px;height:28px;background:var(--st2);animation:sh 1.6s infinite}
+@keyframes sh{0%{transform:scaleY(0);transform-origin:top}50%{transform:scaleY(1);transform-origin:top}51%{transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
+.bay{position:absolute;left:max(24px,calc((100vw - 1300px)/2));bottom:8vh;width:min(420px,calc(100% - 48px));background:rgba(255,255,255,.9);backdrop-filter:blur(14px);border-radius:6px;padding:22px 24px;box-shadow:0 30px 60px -30px rgba(27,34,37,.35);opacity:0;transform:translateY(14px);transition:opacity .45s,transform .45s;pointer-events:none}
+.bay.on{opacity:1;transform:none;pointer-events:auto}
+.bay .br{display:inline-flex;align-items:center;gap:8px;font-size:12.5px;font-weight:800;letter-spacing:.06em}
+.bay .br i{width:10px;height:10px;border-radius:50%}
+.bay h3{font-family:"Cormorant Garamond",serif;font-size:44px;font-weight:600;margin-top:6px}
+.bay p{color:var(--muted);font-size:15px;margin-top:4px}
+.bay .acts{display:flex;gap:8px;margin-top:16px}
+.prog{position:absolute;right:max(24px,calc((100vw - 1300px)/2));top:50%;transform:translateY(-50%);display:flex;flex-direction:column;gap:10px}
+.prog i{width:6px;height:6px;border-radius:50%;background:rgba(27,34,37,.22);transition:background .3s,transform .3s}
+.prog i.on{background:var(--ink);transform:scale(1.5)}
+.nogl .stick{background:#e9eae7 url(img/lexus.jpg) center/cover}
+.tabs{display:flex;border-bottom:1px solid var(--line)}
+.tabs button{padding:14px 22px;font-weight:700;font-size:15px;color:var(--muted);border-bottom:2px solid transparent;margin-bottom:-1px;transition:color .2s,border-color .2s}
+.tabs button[aria-selected=true]{color:var(--ink);border-color:var(--ink)}
+.tabs button small{font-weight:600;color:var(--muted);margin-left:6px}
+.bgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);border:1px solid var(--line);margin-top:28px}
+.mc{background:#fff;padding:20px 18px 18px;display:flex;flex-direction:column;transition:background .25s}
+.mc:hover{background:#f7f8f6}
+.mc .im{aspect-ratio:16/10;display:grid;place-items:center}
+.mc .im img{width:100%;height:100%;object-fit:contain;transition:transform .5s cubic-bezier(.2,.8,.1,1)}
+.mc:hover .im img{transform:scale(1.04)}
+.mc b{font-family:"Cormorant Garamond",serif;font-size:26px;font-weight:600;margin-top:8px}
+.mc span{font-size:13px;color:var(--muted)}
+.mc a{margin-top:12px;font-weight:700;font-size:13.5px;text-decoration:underline;text-underline-offset:3px}
+.feat{display:grid;grid-template-columns:1.3fr 1fr;gap:16px;margin-top:16px}
+.feat figure{position:relative;border-radius:6px;overflow:hidden;min-height:340px}
+.feat img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.feat figcaption{position:absolute;left:0;right:0;bottom:0;padding:24px;color:#fff;background:linear-gradient(0deg,rgba(0,0,0,.7),transparent)}
+.feat figcaption b{font-family:"Cormorant Garamond",serif;font-size:32px;font-weight:600;display:block}
+.hist{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(30px,6vw,100px)}
+.tl{list-style:none;border-left:1px solid var(--line)}
+.tl li{position:relative;padding:0 0 30px 34px}
+.tl li::before{content:"";position:absolute;left:-5px;top:12px;width:9px;height:9px;border-radius:50%;background:var(--pl2);border:1.5px solid var(--st2)}
+.tl b{font-family:"Cormorant Garamond",serif;font-size:40px;font-weight:600;line-height:1;display:block}
+.tl p{color:var(--muted);max-width:480px;margin-top:6px}
+.sedi{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.sd{background:#fff;border-radius:6px;padding:26px;box-shadow:0 0 0 1px var(--line);display:flex;flex-direction:column}
+.sd .tg{font-size:12.5px;font-weight:800;letter-spacing:.06em;color:var(--st)}
+.sd h3{font-family:"Cormorant Garamond",serif;font-size:36px;font-weight:600;margin-top:6px}
+.sd p{color:var(--muted);margin-top:6px;font-size:15px}
+.sd .ac{display:flex;gap:8px;margin-top:auto;padding-top:18px}
+.sd .ac .btn{padding:11px 16px;font-size:14px}
+.mini{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:16px}
+.mini div{background:var(--pl2);border-radius:6px;padding:20px 22px;display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
+.mini b{font-size:17px}.mini span{display:block;color:var(--muted);font-size:14px}
+.dd{position:relative}
+.ddb{width:100%;display:flex;flex-direction:column;align-items:flex-start;gap:1px;padding:12px 44px 12px 16px;border-radius:6px;background:#fff;border:1px solid var(--line);text-align:left;position:relative;transition:border-color .2s,box-shadow .2s}
+.ddb:hover{border-color:rgba(27,34,37,.35)}
+.ddb[aria-expanded=true]{border-color:var(--ink);box-shadow:0 0 0 4px rgba(27,34,37,.06)}
+.ddb small{font-size:12px;color:var(--muted);font-weight:600}
+.ddb b{font-size:16px;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%}
+.ddb svg{position:absolute;right:16px;top:50%;width:14px;height:14px;margin-top:-7px;transition:transform .3s}
+.ddb[aria-expanded=true] svg{transform:rotate(180deg)}
+.ddl{position:absolute;z-index:30;top:calc(100% + 6px);left:0;right:0;max-height:300px;overflow:auto;list-style:none;background:#fff;border-radius:6px;padding:6px;box-shadow:0 24px 60px -20px rgba(0,0,0,.35),0 0 0 1px var(--line);opacity:0;transform:translateY(-6px);pointer-events:none;transition:opacity .2s,transform .25s cubic-bezier(.2,.8,.1,1)}
+.dd.open .ddl{opacity:1;transform:none;pointer-events:auto}
+.ddl li{display:flex;align-items:center;gap:12px;padding:9px 12px;border-radius:4px;cursor:pointer;font-weight:600;font-size:15px}
+.ddl li:hover,.ddl li.act{background:var(--pl)}
+.ddl li img{width:46px;height:28px;object-fit:contain;flex:none}
+.ddl li em{font-style:normal;font-size:12px;color:var(--muted);margin-left:auto;font-weight:600}
+.ddl li svg{flex:none;width:16px;height:16px;opacity:0;margin-left:auto}
+.ddl li em+svg{margin-left:8px}
+.ddl li[aria-selected=true] svg{opacity:1}
+.ct{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,6vw,100px);align-items:start}
+.comp{background:#fff;border-radius:6px;padding:clamp(22px,3vw,34px);box-shadow:0 40px 80px -40px rgba(27,34,37,.3),0 0 0 1px var(--line)}
+.comp .g{display:grid;gap:12px}
+.bub{margin-top:20px;background:#DCF8C6;border-radius:14px 14px 4px 14px;padding:14px 16px;font-size:15px;line-height:1.45}
+.bub small{display:block;text-align:right;font-size:11px;color:#55705a;margin-top:4px}
+.comp .btn{width:100%;margin-top:16px;padding:16px}
+.to{font-size:13px;color:var(--muted);margin-top:10px;text-align:center}
+.foot{background:var(--ink);color:#93a0a5;padding:60px 0 36px;font-size:14px}
+.foot .wrap{display:grid;grid-template-columns:2fr 1fr 1fr;gap:30px}
+.foot h4{color:#fff;font-size:14px;margin-bottom:10px}
+.foot li{list-style:none;margin:4px 0}
+.foot .dn{grid-column:1/-1;border-top:1px solid #2b3438;padding-top:22px;margin-top:20px;font-size:12.5px}
+.rv{opacity:0;transform:translateY(24px);transition:opacity .9s,transform 1.1s cubic-bezier(.2,.8,.1,1)}
 .rv.in{opacity:1;transform:none}
-@media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+@media (max-width:1000px){.nav nav{display:none}.burger{display:block}.bgrid{grid-template-columns:1fr 1fr}.feat,.hist,.ct{grid-template-columns:1fr}.sedi{grid-template-columns:1fr}.mini{grid-template-columns:1fr}.shead{flex-direction:column;align-items:flex-start}.prog{display:none}}
+@media (max-width:640px){.wrap{width:calc(100% - 32px)}body{font-size:16px}.tabs button{padding:12px 12px;font-size:14px}.tabs button small{display:none}.bay{bottom:5vh}.bay h3{font-size:36px}.foot .wrap{grid-template-columns:1fr}.intro{padding-bottom:12vh}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}.rv{opacity:1;transform:none}}
 </style>
 </head>
 <body>
-<div class="demo"><b>Demo di restyling</b> non ufficiale per Bi Auto S.p.A., realizzata da <a href="https://carlhost.com" target="_blank" rel="noopener">CarlHost</a>. Sedi, storia e contatti dal sito attuale.</div>
-<nav><a class="logo" href="#">BiAuto</a><div class="nl"><a href="#storia">Storia</a><a href="#marchi">Marchi</a><a href="#sedi">Sedi</a><a class="wa" href="#whatsapp">WhatsApp</a></div></nav>
-<main>
-<section class="hero" aria-label="La cupola di Firenze, costruita mattone per mattone">
+<div class="demo">Demo di restyling non ufficiale per Bi Auto S.p.A., realizzata da <a href="https://carlhost.com" target="_blank" rel="noopener">CarlHost</a>. Modelli, storia e sedi dal sito attuale.</div>
+<header class="nav" id="nav"><div class="wrap">
+ <a class="logo" href="#top" aria-label="BiAuto, home"><b>BiAuto</b><span>Toyota, Lexus, Kia</span></a>
+ <nav aria-label="Principale"><a class="nl" href="#modelli">Modelli</a><a class="nl" href="#storia">Storia</a><a class="nl" href="#sedi">Sedi</a>
+  <a class="btn b1" href="#scrivici"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2z"/></svg>Scrivici</a></nav>
+ <button class="burger" id="burger" aria-label="Apri menu"><i></i><i></i><i></i></button>
+</div></header>
+<div class="mm" id="mm" role="dialog" aria-label="Menu"><button class="x" id="mmx" aria-label="Chiudi menu">×</button><a href="#modelli">Modelli</a><a href="#storia">Storia</a><a href="#sedi">Sedi</a><a href="#scrivici">Scrivici</a></div>
+
+<main id="top">
+<section class="tour" id="tour" aria-label="Galleria 3D dei modelli">
+ <div class="stick">
   <canvas id="gl" aria-hidden="true"></canvas>
-  <div class="hc">
-    <h1 class="rv">Dal 1960, a Firenze.</h1>
-    <p class="rv">Concessionario ufficiale Toyota, Lexus e Kia per Firenze e provincia, con sedi a Sesto Fiorentino, Firenze Sud e Borgo San Lorenzo.</p>
-    <div class="cta rv"><a class="btn w" href="#whatsapp"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2.1 1-2.4c.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.7-.1l2 .9c.3.1.5.2.5.3.1.2.1.7-.1 1.3Z"/></svg>Scrivici su WhatsApp</a><a class="btn g" href="#sedi">Le sedi</a></div>
-  </div>
-  <div class="yrs" id="yrs" aria-hidden="true"><div><b>1962</b>Alfa Romeo</div><div><b>1994</b>Toyota</div><div><b>2013</b>Lexus</div><div><b>2023</b>Kia</div></div>
+  <div class="intro" id="intro"><div class="wrap"><div>
+   <div class="kick">FIRENZE, DAL 1960</div>
+   <h1>Una galleria <em>in prospettiva.</em></h1>
+   <p>Concessionario ufficiale Toyota, Lexus e Kia per Firenze e provincia. Scorri e attraversa la loggia: in ogni campata, un modello.</p>
+   <div class="hb"><a class="btn b1" href="#modelli">Tutti i modelli</a><a class="btn b2" href="#scrivici">Scrivici su WhatsApp</a></div>
+  </div></div></div>
+  <div class="bay" id="bay"><span class="br" id="bbr"><i></i>TOYOTA</span><h3 id="bnm"></h3><p id="bds"></p><div class="acts"><a class="btn b1" id="bq" target="_blank" rel="noopener" href="#">Chiedi un preventivo</a></div></div>
+  <div class="prog" id="prog"></div>
+  <div class="scrollhint" id="sh">SCORRI<i></i></div>
+ </div>
 </section>
 
-<section class="sec" id="storia">
-  <h2 class="rv">Una storia costruita un mattone alla volta.</h2>
-  <p class="lead rv">Alla fine degli anni '50 tre giovani fratelli dal Mugello arrivano a Sesto Fiorentino. Da quella officina nasce BiAuto.</p>
-  <div class="story">
-    <article class="rv"><time>1960</time><p>I fratelli Biancalani fondano l'officina "Biancalani e Fratelli".</p></article>
-    <article class="rv"><time>1962</time><p>Si inaugura il primo salone Alfa Romeo.</p></article>
-    <article class="rv"><time>1984</time><p>A Sesto Fiorentino apre la concessionaria Alfa Romeo "Biancalani Auto", con usato e officina.</p></article>
-    <article class="rv"><time>1994</time><p>Inizia la strada con Toyota Motor Italia.</p></article>
-    <article class="rv"><time>2013</time><p>Si aggiunge Lexus.</p></article>
-    <article class="rv"><time>2023</time><p>Dal 1° ottobre, concessionario esclusivo Kia per Firenze e provincia.</p></article>
-  </div>
+<section class="sec" id="modelli">
+ <div class="wrap">
+  <div class="shead rv"><div><div class="kick">TRE MARCHI, UNA SOLA CASA</div><h2 class="h2" style="margin-top:10px">I modelli</h2><p class="lead">La gamma nuova Toyota, Lexus e Kia, ibrida ed elettrica. Per ogni modello, un preventivo in un messaggio.</p></div></div>
+  <div class="tabs rv" id="tabs" role="tablist" aria-label="Marchi"></div>
+  <div class="bgrid" id="bgrid"></div>
+  <div class="feat rv"><figure><img src="img/lexus.jpg" alt="Lexus LBX" loading="lazy"><figcaption><b>Lexus, dal 2013</b>La casa premium di Toyota, nello showroom BiAuto.</figcaption></figure><figure><img src="img/seltos.jpg" alt="Kia Seltos" loading="lazy"><figcaption><b>Kia, dal 2023</b>Concessionario esclusivo per Firenze e provincia.</figcaption></figure></div>
+ </div>
 </section>
 
-<section class="sec" id="marchi" style="padding-top:0">
-  <h2 class="rv">Tre marchi, una sola casa.</h2>
-  <div class="marchi rv">
-    <div><h3>Toyota</h3><small>dal 1994</small><p>Gamma nuova, ibrida ed elettrica, con promozioni e auto pronte in consegna.</p></div>
-    <div><h3>Lexus</h3><small>dal 2013</small><p>La casa premium di Toyota, nello showroom BiAuto.</p></div>
-    <div><h3>Kia</h3><small>dal 2023</small><p>Concessionario esclusivo per Firenze e provincia.</p></div>
-  </div>
+<section class="sec" id="storia" style="background:var(--pl2)">
+ <div class="wrap hist">
+  <div class="rv"><div class="kick">LA STORIA</div><h2 class="h2" style="margin-top:10px">Un mattone alla volta.</h2><p class="lead">Alla fine degli anni '50 tre giovani fratelli dal Mugello arrivano a Sesto Fiorentino. Da quella officina nasce BiAuto.</p></div>
+  <ol class="tl rv">
+   <li><b>1960</b><p>I fratelli Biancalani fondano l'officina "Biancalani e Fratelli".</p></li>
+   <li><b>1962</b><p>Si inaugura il primo salone Alfa Romeo.</p></li>
+   <li><b>1984</b><p>A Sesto Fiorentino apre la concessionaria Alfa Romeo "Biancalani Auto", con usato e officina.</p></li>
+   <li><b>1994</b><p>Inizia la strada con Toyota Motor Italia.</p></li>
+   <li><b>2013</b><p>Si aggiunge Lexus.</p></li>
+   <li><b>2023</b><p>Dal 1° ottobre, concessionario esclusivo Kia per Firenze e provincia.</p></li>
+  </ol>
+ </div>
 </section>
 
-<section class="sec" id="sedi" style="padding-top:0">
-  <h2 class="rv">Dove trovarci.</h2>
+<section class="sec" id="sedi">
+ <div class="wrap">
+  <div class="shead rv"><div><div class="kick">DOVE TROVARCI</div><h2 class="h2" style="margin-top:10px">Firenze e provincia</h2></div></div>
   <div class="sedi">
-    <article class="sd rv"><h3>Sesto Fiorentino</h3><span class="ad">Via San Morese 9, 50019 Sesto Fiorentino. Qui si trova anche il Centro Usato.</span><div class="row"><a href="tel:+3905579971">055 79971</a><a class="w" target="_blank" rel="noopener" href="https://wa.me/393468498566">WhatsApp</a></div></article>
-    <article class="sd rv"><h3>Firenze Sud</h3><span class="ad">Zona Varlungo, Via G. Ambrosoli 68/70, 50136 Firenze</span><div class="row"><a href="tel:+3905579971">055 79971</a><a class="w" target="_blank" rel="noopener" href="https://wa.me/393468498566">WhatsApp</a></div></article>
-    <article class="sd rv"><h3>Borgo San Lorenzo</h3><span class="ad">Via Giovanni XXIII 51, 50032 Borgo San Lorenzo</span><div class="row"><a href="tel:+390557997541">055 7997541</a><a class="w" target="_blank" rel="noopener" href="https://wa.me/393468498566">WhatsApp</a></div></article>
+   <article class="sd rv"><span class="tg">SEDE E CENTRO USATO</span><h3>Sesto Fiorentino</h3><p>Via San Morese 9, 50019 Sesto Fiorentino</p><div class="ac"><a class="btn b1" href="tel:+3905579971">055 79971</a><a class="btn b2" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=BiAuto%20Via%20San%20Morese%209%20Sesto%20Fiorentino">Indicazioni</a></div></article>
+   <article class="sd rv"><span class="tg">ZONA VARLUNGO</span><h3>Firenze Sud</h3><p>Via G. Ambrosoli 68/70, 50136 Firenze</p><div class="ac"><a class="btn b1" href="tel:+3905579971">055 79971</a><a class="btn b2" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=BiAuto%20Via%20Ambrosoli%2068%20Firenze">Indicazioni</a></div></article>
+   <article class="sd rv"><span class="tg">MUGELLO</span><h3>Borgo San Lorenzo</h3><p>Via Giovanni XXIII 51, 50032 Borgo San Lorenzo</p><div class="ac"><a class="btn b1" href="tel:+390557997541">055 7997541</a><a class="btn b2" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=BiAuto%20Via%20Giovanni%20XXIII%2051%20Borgo%20San%20Lorenzo">Indicazioni</a></div></article>
   </div>
-  <div class="side">
-    <article class="sd rv"><h3>Carrozzeria BiAuto</h3><span class="ad">Via Lama Luciano 25, 50019 Sesto Fiorentino</span><div class="row"><a href="tel:+390557997303">055 7997303</a></div></article>
-    <article class="sd rv"><h3>Centro Consegne</h3><span class="ad">Via San Morese 44, 50041 Calenzano</span><div class="row"><a href="tel:+390557997203">055 7997203</a></div></article>
-  </div>
+  <div class="mini rv"><div><p><b>Carrozzeria BiAuto</b><span>Via Lama Luciano 25, Sesto Fiorentino</span></p><a class="btn b2" href="tel:+390557997303">055 7997303</a></div><div><p><b>Centro Consegne</b><span>Via San Morese 44, Calenzano</span></p><a class="btn b2" href="tel:+390557997203">055 7997203</a></div></div>
+ </div>
 </section>
 
-<section class="dark" id="whatsapp"><div class="sec">
-  <div><h2>Scrivici, ti rispondiamo noi.</h2><p class="lead">Scegli la sede e cosa ti serve: il messaggio è già pronto e arriva al WhatsApp di BiAuto.</p></div>
-  <div class="box">
-    <div class="l">Sede</div><div class="chips" id="cS"><button class="on">Sesto Fiorentino</button><button>Firenze Sud</button><button>Borgo San Lorenzo</button></div>
-    <div class="l">Mi serve</div><div class="chips" id="cW"><button class="on">un preventivo Toyota</button><button>un preventivo Lexus</button><button>un preventivo Kia</button><button>un'auto usata</button><button>l'officina</button><button>la carrozzeria</button></div>
-    <div class="bub" id="bub"></div><p class="route">Il messaggio arriva a: BiAuto, WhatsApp Business</p>
-    <a class="btn w" id="go" href="#" target="_blank" rel="noopener">Apri WhatsApp</a>
-  </div>
-</div></section>
+<section class="sec" id="scrivici" style="background:#fff">
+ <div class="wrap ct">
+  <div class="rv"><div class="kick">SCRIVICI</div><h2 class="h2" style="margin-top:10px">Ti rispondiamo noi.</h2><p class="lead">Scegli il modello, la sede e cosa ti serve: il messaggio arriva già pronto al WhatsApp di BiAuto.</p></div>
+  <div class="comp rv"><div class="g"><div class="dd" id="cM" data-label="Modello"></div><div class="dd" id="cS" data-label="Sede"></div><div class="dd" id="cW" data-label="Mi serve"></div></div>
+   <div class="bub"><span id="bub"></span><small>adesso</small></div>
+   <a class="btn b1" id="go" target="_blank" rel="noopener" href="#"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2z"/></svg>Apri WhatsApp</a>
+   <p class="to">Arriva a: BiAuto, +39 346 849 8566</p></div>
+ </div>
+</section>
 </main>
-<footer><div class="in"><div><b>Bi Auto S.p.A.</b><br>Via San Morese 9, Sesto Fiorentino (FI). P.IVA 04585090485</div><div><b>Questa è una demo</b><br>Restyling dimostrativo non ufficiale, realizzato da CarlHost. Non indicizzato.</div></div></footer>
+
+<footer class="foot"><div class="wrap">
+ <div><div class="logo" style="color:#fff"><b>BiAuto</b></div><p style="margin-top:14px">Bi Auto S.p.A., Via San Morese 9, Sesto Fiorentino (FI)<br>P.IVA 04585090485</p></div>
+ <div><h4>Sedi</h4><ul><li>Sesto Fiorentino</li><li>Firenze Sud</li><li>Borgo San Lorenzo</li></ul></div>
+ <div><h4>Marchi</h4><ul><li>Toyota</li><li>Lexus</li><li>Kia</li></ul></div>
+ <div class="dn"><b style="color:#fff">Questa è una demo.</b> Restyling dimostrativo non ufficiale realizzato da CarlHost. La loggia 3D è un'illustrazione ispirata all'architettura fiorentina. Marchi e immagini appartengono ai rispettivi titolari. Pagina non indicizzata.</div>
+</div></footer>
+
 <script>
-let s="Sesto Fiorentino",w="un preventivo Toyota";
-function upd(){const t=`Salve, vorrei ${w} presso la sede BiAuto di ${s}.`;document.getElementById("bub").textContent=t;document.getElementById("go").href="https://wa.me/393468498566?text="+encodeURIComponent(t);}
-[["cS",v=>s=v],["cW",v=>w=v]].forEach(([id,f])=>document.getElementById(id).addEventListener("click",e=>{const x=e.target.closest("button");if(!x)return;x.parentNode.querySelectorAll("button").forEach(y=>y.classList.toggle("on",y===x));f(x.textContent);upd();}));upd();
-const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target);}}),{threshold:.12});
+const $=s=>document.querySelector(s),WA="393468498566",wa=t=>`https://wa.me/${WA}?text=${encodeURIComponent(t)}`;
+const BR={Toyota:{c:"#EB0A1E",m:[["landcruiser","Land Cruiser"],["rav4","RAV4"],["bz4x","bZ4X"],["chr","C-HR"],["yariscross","Yaris Cross"],["yaris","Yaris Hybrid"],["gryaris","GR Yaris"],["prius","Prius Plug-in"],["hilux","Hilux"]]},
+ Lexus:{c:"#1A1A1A",m:[["rx","RX"],["lbx","LBX"],["ux","UX"],["rz","RZ"],["lm","LM"]]},
+ Kia:{c:"#05141F",m:[["ev9","EV9"],["ev6","EV6"],["ev4","EV4"],["sportage","Sportage"],["seltos","Seltos"],["ev2","EV2"],["picanto","Picanto"]]}};
+window.TOUR=[["Toyota","landcruiser","Land Cruiser","L'icona del fuoristrada Toyota, rinnovata."],["Lexus","rx","RX","Il SUV premium di Lexus, ibrido."],["Kia","ev9","EV9","Il grande SUV elettrico a sette posti di Kia."],["Toyota","gryaris","GR Yaris","La sportiva nata dai rally di Toyota Gazoo Racing."],["Lexus","lbx","LBX","La Lexus compatta, pensata per la città."],["Kia","ev4","EV4","La berlina elettrica Kia di nuova generazione."]];
+const chk='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg>',chev='<svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 4l4 4 4-4"/></svg>';
+function DD(el,opts,val,onch,sub,img){const id=el.id+"L";
+ el.innerHTML=`<button type="button" class="ddb" aria-haspopup="listbox" aria-expanded="false" aria-controls="${id}"><small>${el.dataset.label}</small><b></b>${chev}</button><ul class="ddl" role="listbox" id="${id}">${opts.map((o,i)=>`<li role="option" aria-selected="false">${img&&img[i]?`<img src="img/${img[i]}.webp" alt="" loading="lazy">`:""}<span>${o}</span>${sub&&sub[i]?`<em>${sub[i]}</em>`:""}${chk}</li>`).join("")}</ul>`;
+ const b=el.querySelector(".ddb"),li=[...el.querySelectorAll("li")];let cur=Math.max(0,opts.indexOf(val)),act=cur;
+ const set=(i,f)=>{cur=i;li.forEach((x,k)=>x.setAttribute("aria-selected",k===i));b.querySelector("b").textContent=opts[i];if(f)onch(opts[i],i)};
+ const hi=i=>{act=(i+li.length)%li.length;li.forEach((x,k)=>x.classList.toggle("act",k===act));li[act].scrollIntoView({block:"nearest"})};
+ const open=o=>{document.querySelectorAll(".dd.open").forEach(d=>{if(d!==el){d.classList.remove("open");d.querySelector(".ddb").setAttribute("aria-expanded","false")}});el.classList.toggle("open",o);b.setAttribute("aria-expanded",o);if(o)hi(cur)};
+ b.onclick=()=>open(!el.classList.contains("open"));
+ b.onkeydown=e=>{const o=el.classList.contains("open");if(e.key==="ArrowDown"||e.key==="ArrowUp"){e.preventDefault();if(!o)open(true);else hi(act+(e.key==="ArrowDown"?1:-1))}else if((e.key==="Enter"||e.key===" ")&&o){e.preventDefault();set(act,true);open(false)}else if(e.key==="Escape")open(false)};
+ li.forEach((x,k)=>{x.onclick=()=>{set(k,true);open(false);b.focus()};x.onmousemove=()=>hi(k)});set(cur,false);
+ return{set:v=>{const i=opts.indexOf(v);if(i>=0)set(i,false)}};}
+document.addEventListener("click",e=>{if(!e.target.closest(".dd"))document.querySelectorAll(".dd.open").forEach(d=>{d.classList.remove("open");d.querySelector(".ddb").setAttribute("aria-expanded","false")})});
+$("#tabs").innerHTML=Object.keys(BR).map(b=>`<button role="tab" aria-selected="false" data-b="${b}">${b}<small>${BR[b].m.length} modelli</small></button>`).join("");
+function tab(b){document.querySelectorAll("#tabs button").forEach(x=>x.setAttribute("aria-selected",x.dataset.b===b));$("#bgrid").innerHTML=BR[b].m.map(m=>`<article class="mc"><div class="im"><img src="img/${m[0]}.webp" alt="${b} ${m[1]}" loading="lazy"></div><b>${b} ${m[1]}</b><span>Nuova, anche in pronta consegna</span><a target="_blank" rel="noopener" href="${wa(`Buongiorno, vorrei un preventivo per ${b} ${m[1]}.`)}">Chiedi un preventivo</a></article>`).join("")}
+$("#tabs").onclick=e=>{const x=e.target.closest("button");if(x)tab(x.dataset.b)};tab("Toyota");
+window.showBay=i=>{const bay=$("#bay");if(i<0){bay.classList.remove("on");document.querySelectorAll("#prog i").forEach(d=>d.classList.remove("on"));return}const t=TOUR[i];$("#bbr").innerHTML=`<i style="background:${BR[t[0]].c}"></i>${t[0].toUpperCase()}`;$("#bnm").textContent=t[2];$("#bds").textContent=t[3];$("#bq").href=wa(`Buongiorno, vorrei un preventivo per ${t[0]} ${t[2]}.`);bay.classList.add("on");document.querySelectorAll("#prog i").forEach((d,k)=>d.classList.toggle("on",k===i))};
+$("#prog").innerHTML=TOUR.map(()=>"<i></i>").join("");
+const ALL=[];Object.entries(BR).forEach(([b,v])=>v.m.forEach(m=>ALL.push([`${b} ${m[1]}`,m[0],b])));
+const C={m:"Toyota RAV4",s:"Sesto Fiorentino",w:"un preventivo"};
+function cu(){const t=`Buongiorno, vorrei ${C.w}${C.m==="Un'auto usata o km 0"?" per un'auto usata o km 0":" per "+C.m}, presso la sede BiAuto di ${C.s}.`;$("#bub").textContent=t;$("#go").href=wa(t)}
+DD($("#cM"),[...ALL.map(a=>a[0]),"Un'auto usata o km 0"],C.m,v=>{C.m=v;cu()},[...ALL.map(a=>a[2]),""],[...ALL.map(a=>a[1]),""]);
+DD($("#cS"),["Sesto Fiorentino","Firenze Sud","Borgo San Lorenzo"],C.s,v=>{C.s=v;cu()});
+DD($("#cW"),["un preventivo","un test drive","prenotare l'officina","la carrozzeria","una valutazione della mia auto"],C.w,v=>{C.w=v;cu()});cu();
+const nav=$("#nav"),db=$(".demo");
+function onS(){nav.style.top=Math.max(0,db.offsetHeight-scrollY)+"px";nav.classList.toggle("solid",scrollY>$("#tour").offsetHeight-120)}
+addEventListener("scroll",onS,{passive:true});addEventListener("resize",onS);onS();
+$("#burger").onclick=()=>$("#mm").classList.add("open");$("#mmx").onclick=()=>$("#mm").classList.remove("open");document.querySelectorAll("#mm a").forEach(a=>a.onclick=()=>$("#mm").classList.remove("open"));
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}}),{threshold:.1});
 document.querySelectorAll(".rv").forEach(el=>io.observe(el));
 </script>
-<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"}}</script>
+
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js"}}</script>
 <script type="module">
 import * as THREE from "three";
-const cv=document.getElementById("gl");
-const R=new THREE.WebGLRenderer({canvas:cv,antialias:true,alpha:true});
-R.setPixelRatio(Math.min(devicePixelRatio,2));R.toneMapping=THREE.ACESFilmicToneMapping;R.toneMappingExposure=1.05;R.shadowMap.enabled=true;
-const S=new THREE.Scene();S.fog=new THREE.Fog(0x2a3346,26,60);
-const cam=new THREE.PerspectiveCamera(36,1,.1,200);
-S.add(new THREE.HemisphereLight(0xaebbd6,0x3a2a26,.9));
-const sun=new THREE.DirectionalLight(0xffc49a,2.6);sun.position.set(-14,9,10);sun.castShadow=true;sun.shadow.mapSize.set(2048,2048);
-Object.assign(sun.shadow.camera,{left:-10,right:10,top:12,bottom:-6,near:1,far:60});S.add(sun);
-const rim=new THREE.DirectionalLight(0x8fa6d8,.8);rim.position.set(10,6,-10);S.add(rim);
-const G=new THREE.Group();S.add(G);
-const RD=4,OCT=8,cos8=Math.cos(Math.PI/8);
-// quinto acuto profile: x = -0.6R + 1.6R cos t, y = 1.6R sin t
-const prof=t=>[ -0.6*RD+1.6*RD*Math.cos(t), 1.6*RD*Math.sin(t) ];
-const TMAX=Math.acos((0.17*RD+0.6*RD)/(1.6*RD));
-// drum
-const marble=new THREE.MeshStandardMaterial({color:0xefeae2,roughness:.55});
-const green=new THREE.MeshStandardMaterial({color:0x3e5a4a,roughness:.6});
-const drumH=2.4;
-const drum=new THREE.Mesh(new THREE.CylinderGeometry(RD/cos8*1.02,RD/cos8*1.02,drumH,OCT,1),marble);drum.rotation.y=Math.PI/8;drum.position.y=-drumH/2;drum.castShadow=drum.receiveShadow=true;G.add(drum);
-for(const y of [-.15,-drumH+.25]){const b=new THREE.Mesh(new THREE.CylinderGeometry(RD/cos8*1.035,RD/cos8*1.035,.14,OCT),green);b.rotation.y=Math.PI/8;b.position.y=y;G.add(b);}
-// oculi
-const ocG=new THREE.TorusGeometry(.42,.09,10,28),ocM=new THREE.MeshStandardMaterial({color:0x22262b,roughness:.9});
-for(let k=0;k<OCT;k++){const a=(k+.5)/OCT*Math.PI*2;const o=new THREE.Mesh(new THREE.CircleGeometry(.4,24),ocM);const rr=RD*1.03;o.position.set(Math.cos(a)*rr,-drumH/2,Math.sin(a)*rr);o.lookAt(o.position.x*2,-drumH/2,o.position.z*2);G.add(o);const t=new THREE.Mesh(ocG,marble);t.position.copy(o.position);t.quaternion.copy(o.quaternion);G.add(t);}
-// lower building block
-const base=new THREE.Mesh(new THREE.BoxGeometry(14,3,9),new THREE.MeshStandardMaterial({color:0xe6dfd4,roughness:.7}));base.position.y=-drumH-1.5;base.receiveShadow=base.castShadow=true;G.add(base);
-for(let i=-3;i<=3;i++){const p=new THREE.Mesh(new THREE.BoxGeometry(.18,3,.1),green);p.position.set(i*2,-drumH-1.5,4.55);G.add(p);}
-// bricks on octagonal shells
-const BL=.26,BH=.12,BD=.2;
-const bricks=[];
-const LAY=Math.round((1.6*RD*TMAX)/BH*0.62);
-for(let i=0;i<LAY;i++){
-  const t=i/LAY*TMAX,[x,y]=prof(t),[x2,y2]=prof((i+1)/LAY*TMAX);
-  const tilt=Math.atan2(x-x2,y2-y);
-  for(let k=0;k<OCT;k++){
-    const a0=k/OCT*Math.PI*2,a1=(k+1)/OCT*Math.PI*2;
-    const vr=x/cos8;const p0=[Math.cos(a0)*vr,Math.sin(a0)*vr],p1=[Math.cos(a1)*vr,Math.sin(a1)*vr];
-    const len=Math.hypot(p1[0]-p0[0],p1[1]-p0[1]);const n=Math.max(1,Math.floor(len/BL));
-    const am=(a0+a1)/2;
-    for(let j=0;j<n;j++){
-      const f=(j+.5)/n;const px=p0[0]+(p1[0]-p0[0])*f,pz=p0[1]+(p1[1]-p0[1])*f;
-      const spina=(j+i*3)%7===0;
-      bricks.push({x:px,y,z:pz,ry:-am+Math.PI/2,tilt,spina,layer:i,sc:len/n/BL});
-    }
-  }
+const reduce=matchMedia("(prefers-reduced-motion: reduce)").matches;
+const canvas=document.getElementById("gl"),tour=document.getElementById("tour"),stick=canvas.parentElement;
+let R;try{R=new THREE.WebGLRenderer({canvas,antialias:true})}catch(e){}
+if(!R){document.documentElement.classList.add("nogl")}else{
+R.setPixelRatio(Math.min(devicePixelRatio,1.75));R.outputColorSpace=THREE.SRGBColorSpace;R.shadowMap.enabled=true;R.shadowMap.type=THREE.PCFSoftShadowMap;
+const BG=new THREE.Color("#eceeea");R.setClearColor(BG,1);
+const scene=new THREE.Scene();scene.fog=new THREE.Fog(BG,14,58);
+const cam=new THREE.PerspectiveCamera(52,1,.1,120);
+scene.add(new THREE.HemisphereLight(0xffffff,0xc9c4ba,1.15));
+const sun=new THREE.DirectionalLight(0xfff2de,1.6);sun.position.set(9,12,4);sun.castShadow=true;sun.shadow.mapSize.set(1536,1536);
+const sc=sun.shadow.camera;sc.left=-14;sc.right=14;sc.top=26;sc.bottom=-26;sc.near=1;sc.far=60;scene.add(sun);scene.add(sun.target);
+const BAY=6,N=9,HW=3.3,SPR=3.7;
+const stone=new THREE.MeshStandardMaterial({color:0x7c878c,roughness:.82});
+const plaster=new THREE.MeshStandardMaterial({color:0xf3f3ef,roughness:.95});
+const floor=new THREE.Mesh(new THREE.PlaneGeometry(40,BAY*N+40),new THREE.ShaderMaterial({
+ vertexShader:`varying vec3 vW;void main(){vec4 w=modelMatrix*vec4(position,1.);vW=w.xyz;gl_Position=projectionMatrix*viewMatrix*w;}`,
+ fragmentShader:`varying vec3 vW;float ln(float v,float w){float f=abs(fract(v)-.5);float d=fwidth(v);return 1.-smoothstep(d*w*.5,d*w*1.5,.5-f);}
+ void main(){vec3 c=vec3(.86,.85,.82);float g=max(ln(vW.x/1.5,1.4),ln(vW.z/1.5,1.4));c=mix(c,vec3(.45,.5,.53),g*.55);c*=.96+.04*sin(vW.x*3.1+vW.z*2.3);
+ float fog=smoothstep(14.,58.,abs(vW.z-cameraPosition.z));c=mix(c,vec3(.925,.933,.918),fog);gl_FragColor=vec4(c,1.);
+ #include <colorspace_fragment>
+ }`}));
+floor.rotation.x=-Math.PI/2;floor.position.z=-BAY*N/2+6;scene.add(floor);
+const catcher=new THREE.Mesh(new THREE.PlaneGeometry(40,BAY*N+40),new THREE.ShadowMaterial({opacity:.22}));catcher.rotation.x=-Math.PI/2;catcher.position.set(0,.005,-BAY*N/2+6);catcher.receiveShadow=true;scene.add(catcher);
+const loggia=new THREE.Group();scene.add(loggia);
+const colG=new THREE.CylinderGeometry(.2,.23,SPR,20),capG=new THREE.BoxGeometry(.62,.22,.62),basG=new THREE.BoxGeometry(.56,.18,.56);
+const arcLong=new THREE.TorusGeometry(BAY/2,.13,10,40,Math.PI),arcTrans=new THREE.TorusGeometry(HW,.15,10,48,Math.PI);
+for(let i=0;i<=N;i++){const z=-i*BAY;
+ [-HW,HW].forEach(x=>{const c=new THREE.Mesh(colG,stone);c.position.set(x,SPR/2,z);c.castShadow=true;loggia.add(c);
+  const cp=new THREE.Mesh(capG,stone);cp.position.set(x,SPR+.11,z);cp.castShadow=true;loggia.add(cp);const bs=new THREE.Mesh(basG,stone);bs.position.set(x,.09,z);loggia.add(bs);
+  if(i<N){const a=new THREE.Mesh(arcLong,stone);a.rotation.y=Math.PI/2;a.position.set(x,SPR+.22,z-BAY/2);a.castShadow=true;loggia.add(a);
+   const wall=new THREE.Mesh(new THREE.PlaneGeometry(BAY,1.6),plaster);wall.rotation.y=x<0?Math.PI/2:-Math.PI/2;wall.position.set(x,SPR+.22+BAY/2+.55,z-BAY/2);loggia.add(wall)}});
+ const t=new THREE.Mesh(arcTrans,stone);t.position.set(0,SPR+.22,z);t.castShadow=true;loggia.add(t);
+ if(i<N){const ceil=new THREE.Mesh(new THREE.CircleGeometry(.9,40),new THREE.MeshStandardMaterial({color:0xdfe6ea,roughness:.9}));ceil.rotation.x=Math.PI/2;ceil.position.set(0,SPR+HW+.6,z-BAY/2);loggia.add(ceil);
+  const ring=new THREE.Mesh(new THREE.TorusGeometry(.92,.05,8,40),stone);ring.rotation.x=Math.PI/2;ring.position.copy(ceil.position);loggia.add(ring)}}
+const vault=new THREE.Mesh(new THREE.BoxGeometry(HW*2+1.2,.3,BAY*N+.6),plaster);vault.position.set(0,SPR+HW+.78,-BAY*N/2);loggia.add(vault);
+[-1,1].forEach(s=>{const cor=new THREE.Mesh(new THREE.BoxGeometry(.5,.24,BAY*N+.6),stone);cor.position.set(s*HW,SPR+HW+.55,-BAY*N/2);loggia.add(cor);
+ const st=new THREE.Mesh(new THREE.BoxGeometry(.9,.16,BAY*N+4),stone);st.position.set(s*(HW+.2),.08,-BAY*N/2);st.receiveShadow=true;loggia.add(st)});
+const loader=new THREE.TextureLoader(),cars=[];
+const shc=document.createElement("canvas");shc.width=256;shc.height=64;const sx=shc.getContext("2d"),gr=sx.createRadialGradient(128,32,4,128,32,128);gr.addColorStop(0,"rgba(30,34,36,.55)");gr.addColorStop(1,"rgba(30,34,36,0)");sx.fillStyle=gr;sx.fillRect(0,0,256,64);
+const shT=new THREE.CanvasTexture(shc);
+TOUR.forEach((t,i)=>{const z=-(i+1)*BAY+BAY*.15;const m=new THREE.Mesh(new THREE.PlaneGeometry(1,1),new THREE.MeshBasicMaterial({transparent:true,toneMapped:false,alphaTest:.02,fog:false}));
+ loader.load(`img/${t[1]}.webp`,tx=>{tx.colorSpace=THREE.SRGBColorSpace;tx.anisotropy=8;m.material.map=tx;m.material.needsUpdate=true;const w=3.9,h=w*tx.image.height/tx.image.width;m.scale.set(w,h,1);m.position.y=h/2-.02});
+ m.position.set(0,1,z);scene.add(m);const s=new THREE.Mesh(new THREE.PlaneGeometry(4.6,1.6),new THREE.MeshBasicMaterial({map:shT,transparent:true,depthWrite:false}));s.rotation.x=-Math.PI/2;s.position.set(0,.01,z+.1);scene.add(s);cars.push({m,z})});
+let W=1,H=1,mob=false;
+function size(){W=stick.clientWidth;H=stick.clientHeight;mob=W<760;R.setSize(W,H,false);cam.aspect=W/H;cam.fov=mob?64:50;cam.updateProjectionMatrix()}
+size();addEventListener("resize",size);
+let mx=0,my=0;addEventListener("pointermove",e=>{mx=e.clientX/innerWidth-.5;my=e.clientY/innerHeight-.5},{passive:true});
+const intro=document.getElementById("intro"),hint=document.getElementById("sh");
+let p=0,cz=7,last=-2,vis=true;new IntersectionObserver(es=>vis=es[0].isIntersecting).observe(tour);
+function prog(){const r=tour.getBoundingClientRect(),tot=tour.offsetHeight-innerHeight;return Math.min(1,Math.max(0,-r.top/tot))}
+function frame(){p=prog();const end=-(TOUR.length)*BAY+BAY*.15+4.2;const tz=7+(end-7)*p;cz+=(tz-cz)*(reduce?1:.08);
+ cam.position.set(mx*.5,1.62-my*.15,cz);cam.lookAt(mx*1.2,1.5-my*.3,cz-10);
+ sun.position.set(9,12,cz+4);sun.target.position.set(0,0,cz-8);
+ intro.style.opacity=Math.max(0,1-p*7);intro.style.pointerEvents=p>.08?"none":"auto";hint.style.opacity=Math.max(0,1-p*12);
+ let act=-1;cars.forEach((c,i)=>{const d=cz-c.z;if(d>2.5&&d<9.5)act=i});if(p<.06)act=-1;
+ if(act!==last){last=act;window.showBay&&window.showBay(act)}
+ R.render(scene,cam)}
+function tick(){requestAnimationFrame(tick);if(vis)frame()}
+tick();window.__g={frame};
 }
-const bg=new THREE.BoxGeometry(BL*.94,BH*.86,BD);
-const bm=new THREE.MeshStandardMaterial({roughness:.78,metalness:0});
-const IM=new THREE.InstancedMesh(bg,bm,bricks.length);IM.castShadow=IM.receiveShadow=true;
-const col=new THREE.Color();
-bricks.forEach((b,i)=>{col.setHSL(.035+Math.random()*.02,.5+Math.random()*.12,.36+Math.random()*.1);if(b.spina)col.multiplyScalar(.8);IM.setColorAt(i,col);});
-G.add(IM);
-// marble ribs at the 8 corners
-for(let k=0;k<OCT;k++){
-  const a=k/OCT*Math.PI*2;const pts=[];
-  for(let i=0;i<=40;i++){const [x,y]=prof(i/40*TMAX);const vr=x/cos8+.06;pts.push(new THREE.Vector3(Math.cos(a)*vr,y,Math.sin(a)*vr));}
-  const rib=new THREE.Mesh(new THREE.TubeGeometry(new THREE.CatmullRomCurve3(pts),60,.11,8),marble);rib.castShadow=true;rib.userData.rib=1;G.add(rib);
-}
-// lantern
-const lan=new THREE.Group();const [lx,ly]=prof(TMAX);lan.position.y=ly;G.add(lan);
-const lb=new THREE.Mesh(new THREE.CylinderGeometry(.75,.85,.3,OCT),marble);lan.add(lb);
-const lc=new THREE.Mesh(new THREE.CylinderGeometry(.5,.55,1.2,OCT,1,true),marble);lc.position.y=.75;lan.add(lc);
-const glow=new THREE.Mesh(new THREE.CylinderGeometry(.42,.42,1.1,OCT),new THREE.MeshBasicMaterial({color:0xffd9a0}));glow.position.y=.75;lan.add(glow);
-const lcap=new THREE.Mesh(new THREE.ConeGeometry(.6,1.3,OCT),marble);lcap.position.y=2;lan.add(lcap);
-const ball=new THREE.Mesh(new THREE.SphereGeometry(.16,16,12),new THREE.MeshStandardMaterial({color:0xd8b25a,metalness:.9,roughness:.25}));ball.position.y=2.8;lan.add(ball);
-const lamp=new THREE.PointLight(0xffc58a,0,8);lamp.position.y=.8;lan.add(lamp);
-lan.scale.setScalar(.001);
-// city: low roofs around
-const roofs=new THREE.InstancedMesh(new THREE.BoxGeometry(1,1,1),new THREE.MeshStandardMaterial({roughness:.85}),900);
-let ri=0;const m4=new THREE.Matrix4(),q=new THREE.Quaternion(),v=new THREE.Vector3(),sc=new THREE.Vector3();
-for(let i=0;i<900;i++){
-  const a=Math.random()*Math.PI*2,r=9+Math.pow(Math.random(),.7)*34;
-  const x=Math.cos(a)*r,z=Math.sin(a)*r;if(Math.abs(x)<8&&Math.abs(z)<6)continue;
-  const h=.8+Math.random()*2.2;
-  m4.compose(v.set(x,-drumH-3+h/2,z),q.setFromAxisAngle(new THREE.Vector3(0,1,0),Math.round(Math.random()*4)*Math.PI/2+(Math.random()-.5)*.3),sc.set(1.2+Math.random()*2.2,h,1.2+Math.random()*2.2));
-  roofs.setMatrixAt(ri,m4);col.setHSL(.06+Math.random()*.03,.25+Math.random()*.2,.55+Math.random()*.18);roofs.setColorAt(ri,col);ri++;
-}
-roofs.count=ri;roofs.receiveShadow=roofs.castShadow=true;G.add(roofs);
-const ground=new THREE.Mesh(new THREE.CircleGeometry(80,48),new THREE.MeshStandardMaterial({color:0x6d5a4e,roughness:1}));ground.rotation.x=-Math.PI/2;ground.position.y=-drumH-3;ground.receiveShadow=true;G.add(ground);
-// campanile (Giotto) as a slender tower
-const camp=new THREE.Group();camp.position.set(-6,-drumH-3,-9);G.add(camp);
-const ch=13;const ct=new THREE.Mesh(new THREE.BoxGeometry(1.5,ch,1.5),marble);ct.position.y=ch/2;ct.castShadow=true;camp.add(ct);
-for(let i=1;i<5;i++){const b=new THREE.Mesh(new THREE.BoxGeometry(1.56,.12,1.56),green);b.position.y=i*ch/5;camp.add(b);}
-const ctop=new THREE.Mesh(new THREE.BoxGeometry(1.8,.25,1.8),marble);ctop.position.y=ch+.1;camp.add(ctop);
-// hills
-const hillM=new THREE.MeshStandardMaterial({color:0x3c4a52,roughness:1,flatShading:true});
-for(let i=0;i<9;i++){const h=new THREE.Mesh(new THREE.SphereGeometry(10+Math.random()*8,10,6,0,Math.PI*2,0,Math.PI/2),hillM);const a=Math.PI*.9+i/9*Math.PI*1.2;h.position.set(Math.cos(a)*52,-drumH-3,Math.sin(a)*52);h.scale.y=.35+Math.random()*.25;S.add(h);}
-// build animation
-const dummy=new THREE.Object3D();
-const T0=performance.now();let scrollP=0;
-const red=matchMedia("(prefers-reduced-motion: reduce)").matches;
-function place(prog){
-  const front=prog*(LAY+14);
-  for(let i=0;i<bricks.length;i++){
-    const b=bricks[i];let k=(front-b.layer)/14;k=Math.min(1,Math.max(0,k));
-    const e=1-Math.pow(1-k,3);
-    dummy.position.set(b.x*(1+(1-e)*.9),b.y+(1-e)*6,b.z*(1+(1-e)*.9));
-    dummy.rotation.set(0,0,0);dummy.rotateY(b.ry);dummy.rotateX(b.tilt);
-    if(b.spina)dummy.rotateZ(Math.PI/2);
-    dummy.rotateY((1-e)*3);
-    const s=k<=0?0:e;dummy.scale.set(b.sc*s,s,s);
-    dummy.updateMatrix();IM.setMatrixAt(i,dummy.matrix);
-  }
-  IM.instanceMatrix.needsUpdate=true;
-}
-const yrs=[...document.querySelectorAll("#yrs div")];
-function size(){const w=cv.clientWidth,h=cv.clientHeight;R.setSize(w,h,false);cam.aspect=w/h;cam.updateProjectionMatrix();
-  if(w>900)cam.setViewOffset(w,h,-w*.2,0,w,h);else cam.clearViewOffset();
-  G.position.y=w>900?-.5:2.2;G.scale.setScalar(w<600?.6:1);}
-addEventListener("resize",size);size();
-addEventListener("scroll",()=>{scrollP=Math.min(1,scrollY/innerHeight);},{passive:true});
-let last=-1;
-function tick(now){
-  const t=(now-T0)/1000;
-  const prog=red?1:Math.min(1,Math.max(0,(t-.4)/5.2));
-  if(prog!==last){place(prog);last=prog;}
-  const ls=Math.min(1,Math.max(0,(prog-.9)/.1));lan.scale.setScalar(Math.max(.001,ls));lamp.intensity=ls*6;
-  yrs.forEach((d,i)=>d.classList.toggle("on",prog>=(i+1)/5));
-  const a=(red?0:t*.06)+.9+scrollP*.6;
-  cam.position.set(Math.cos(a)*30,8+scrollP*4,Math.sin(a)*30);
-  cam.lookAt(0,2.4+scrollP*2,0);
-  R.render(S,cam);requestAnimationFrame(tick);
-}
-requestAnimationFrame(tick);
 </script>
 </body>
 </html>
